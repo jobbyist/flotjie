@@ -11,8 +11,11 @@ Memoir trailer for *If I Do Say So Myself…* by Florence K.
 | ElevenLabs flow | active | `ouI1BFv2ROZPnHtSSDwr` |
 | Cover reference | library asset | `RWjkzQsZ5gFGkCjYF9Wt` |
 | Previous Scene 1 still | **retired — do not animate** | gen `IuT4ljAAW51SzdLGADF7` |
+| Previous Scene 1 still-life keyframe | **retired** | gen `yPE5ol82dp7j1JeHHPaT` |
+| Previous Scene 1 1080p clip | **retired** | gen `NHSQcOQknuItgOyKxyXs` |
 | Keyframes 2–6 | **LOCKED / APPROVED** | Use existing stills. Do not regenerate. |
-| Scene 1 keyframe & video | leave as-is | Young-adult reflective retake after Scenes 2–6 videos. |
+| Scene 2 video | **LOCKED / APPROVED** | `video/scene2_clip.mp4` |
+| Scene 3 video | **LOCKED / APPROVED** | `video/scene3_clip.mp4` |
 
 ## Take A narration (approved)
 
@@ -29,7 +32,7 @@ Memoir trailer for *If I Do Say So Myself…* by Florence K.
 
 | Scene | File | Generation ID | Node | Picture |
 |-------|------|---------------|------|---------|
-| 1 | `keyframes/scene1_keyframe.png` | `yPE5ol82dp7j1JeHHPaT` | `YUG99Ng5MbDVOCY4p1Rn` | Still life: twilight window, streetlamp, folded headwrap, gold earring. No person. |
+| 1 | `keyframes/scene1_keyframe.png` | `8i0w729XXjzJqYKX0Y9T` | `CLi9aeVjl3f3Y0I0Bi8d` | Adult woman matching Scene 2 likeness, twilight window, streetlamp glow, headwrap, gold earring, looking toward camera. |
 | 2 | `keyframes/scene2_keyframe.png` | `wNyluSMpwfBUU2mc6gsW` | `v8SzsPkrTjA54gZ5Gsoq` | Adult woman, empty chair, folded cloth, dusk window. |
 | 3 | `keyframes/scene3_keyframe.png` | `Es70TZOjnpKgqauWZoBY` | `hzfvOmLnQOuYgdjM2qvO` | Adult mother in the kitchen; six satchels and shoes by the door. |
 | 4 | `keyframes/scene4_keyframe.png` | `OYdTxxTogh7XjoCRFKoT` | `qq7yEYh6Rf583VfdwDLq` | Adult woman studying at night, textbooks and tea. |
@@ -41,14 +44,28 @@ Memoir trailer for *If I Do Say So Myself…* by Florence K.
 | Item | Value |
 |------|--------|
 | File | `video/scene1_clip.mp4` |
-| Generation ID | `NHSQcOQknuItgOyKxyXs` |
-| Node | `wVwNFWujiTmpKARVt6ad` |
+| Generation ID | `bVuui5CrUeY2h4AJSd4h` |
+| Node | `xuTK4BlbYOp27JN0ekqf` |
 | Model | `kling-4` |
-| Start frame | Scene 1 keyframe `yPE5ol82dp7j1JeHHPaT` |
+| Start frame | Scene 1 keyframe `8i0w729XXjzJqYKX0Y9T` |
 | Duration | 8s (nearest Kling length to Beat 1's 8.202s) |
-| Resolution | 1080p, 16:9 |
-| Actual length | 8.042s, 1924×1076 |
-| Status | leave as-is; Scene 1 retake after Scenes 2–6 videos |
+| Resolution | 720p, 16:9 |
+| Actual length | 8.042s, 1280×716 |
+| Status | generated this pass |
+
+## Scene 1 lip-sync
+
+| Item | Value |
+|------|--------|
+| File | `video/scene1_lipsync.mp4` |
+| Generation ID | `7L4IeCgKeQbhb2lPg3NA` |
+| Node | `xnPsiKit4SZWWIwZ92lQ` |
+| Model | `sync-lipsync-v3` |
+| Source video | Scene 1 clip `bVuui5CrUeY2h4AJSd4h` |
+| Drive audio | Beat 1 Take A, trimmed to 8.042s for sync |
+| Actual length | 8.042s, 1280×716 |
+| Status | generated this pass |
+| Note | `eleven_lipsync_v1` gen `VNnJHEz4UL73kpubdiHD` was blocked by internal moderation; Sync 3 completed the lip-sync. |
 
 ## Scene 2 video
 
@@ -62,7 +79,7 @@ Memoir trailer for *If I Do Say So Myself…* by Florence K.
 | Duration | 10s (nearest Kling length to Beat 2's 10.031s) |
 | Resolution | 720p, 16:9 |
 | Actual length | 10.042s, 1280×716 |
-| Status | generated this pass; awaiting sign-off |
+| Status | **LOCKED / APPROVED** |
 
 ## Scene 3 video
 
@@ -76,8 +93,40 @@ Memoir trailer for *If I Do Say So Myself…* by Florence K.
 | Duration | 8s (nearest Kling length to Beat 3's 7.967s) |
 | Resolution | 720p, 16:9 |
 | Actual length | 8.042s, 1280×716 |
-| Status | generated this pass; awaiting sign-off |
+| Status | **LOCKED / APPROVED** |
 
-## Held for sign-off
+## Score and SFX (Beats 1–3)
 
-Do not generate yet: Scene 4–6 video clips, Scene 1 retake, music score, SFX, or the rough-cut assembly.
+| Item | File | Generation ID | Node | Model | Duration |
+|------|------|---------------|------|-------|----------|
+| Underscore | `audio/score_beats_1_3.mp3` | `juXjJEB7agTycnB0bQmL` | `MhRR8PnHrsttNkoyv2rk` | `eleven_music_v2_5` | 30.024s |
+| Window night SFX | `audio/sfx_window_night.mp3` | `D6aw0Km7eUobKROdFOXg` | `4L2qSBFgDf8mwsAiJGHo` | `eleven_text_to_sound_v3` | 12.042s |
+| Kitchen dusk SFX | `audio/sfx_kitchen_dusk.mp3` | `arFq8OJQbw0SzT9sW6bc` | `TeMyoKzVpEuH3e1ya8rj` | `eleven_text_to_sound_v3` | 8.046s |
+
+## Preview assembly
+
+| Item | Value |
+|------|--------|
+| File | `video/preview_scenes_1_3.mp4` |
+| Duration | 28.792s, 1280×716 |
+| Picture | Scene 1 lip-sync, Scene 2 clip, Scene 3 clip, temporary end card `"If I Do Say So Myself..."` |
+| Audio | Beat 1–3 Take A, ducked underscore, subtle window and kitchen SFX |
+
+## Generation credits this pass
+
+Remaining account balance was not queried.
+
+| Generation | Credits |
+|------------|---------|
+| Scene 1 keyframe `8i0w729XXjzJqYKX0Y9T` | 3044.85 |
+| Score `juXjJEB7agTycnB0bQmL` | 224.95 |
+| Window SFX `D6aw0Km7eUobKROdFOXg` | 20.00 |
+| Kitchen SFX `arFq8OJQbw0SzT9sW6bc` | 13.33 |
+| Scene 1 video `bVuui5CrUeY2h4AJSd4h` | 7610.60 |
+| Eleven lipsync `VNnJHEz4UL73kpubdiHD` (blocked) | 2432.60 |
+| Sync 3 lipsync `7L4IeCgKeQbhb2lPg3NA` | 6480.77 |
+| **Pass total** | **19827.10** |
+
+## Held for later
+
+Do not generate yet: Scene 4–6 video clips.
