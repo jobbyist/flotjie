@@ -112,6 +112,17 @@ Memoir trailer for *If I Do Say So Myself…* by Florence K.
 | Picture | Scene 1 lip-sync, Scene 2 clip, Scene 3 clip, temporary end card `"If I Do Say So Myself..."` |
 | Audio | Beat 1–3 Take A, ducked underscore, subtle window and kitchen SFX |
 
+## End-card replacements (FFmpeg only)
+
+Local FFmpeg only. **0 ElevenLabs credits** used. Scenes 1–3 picture, lip-sync, voiceover, music, and SFX kept from `video/preview_scenes_1_3.mp4`; only the temporary tail end card was removed (cut at 26.292s).
+
+| Item | Path | Detail |
+|------|------|--------|
+| Image end card | `assets/end_card_image.jpg` | Attached still, 1792×1008 source |
+| Video end card | `assets/end_card_video.mp4` | Attached 8.042s card, 1280×720 source |
+| Version A | `video/preview_scenes_1_3_end_image.mp4` | 30.292s, 1280×720, 24 fps, AAC 44.1 kHz stereo. Image held 4.0s with music fade-out. |
+| Version B | `video/preview_scenes_1_3_end_video.mp4` | 34.334s, 1280×720, 24 fps, AAC 44.1 kHz stereo. 8.042s video card with music tail/crossfade. |
+
 ## Generation credits this pass
 
 Remaining account balance was not queried.
@@ -126,6 +137,7 @@ Remaining account balance was not queried.
 | Eleven lipsync `VNnJHEz4UL73kpubdiHD` (blocked) | 2432.60 |
 | Sync 3 lipsync `7L4IeCgKeQbhb2lPg3NA` | 6480.77 |
 | **Pass total** | **19827.10** |
+| End-card preview replacements (FFmpeg) | **0** |
 
 ## Held for later
 
