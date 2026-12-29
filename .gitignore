@@ -30,3 +30,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Trailer masters are tracked. Do not ignore png, mp3, or mp4 under trailer/.
+!trailer/**/*.png
+!trailer/**/*.mp3
+!trailer/**/*.mp4
