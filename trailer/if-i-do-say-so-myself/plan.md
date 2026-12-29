@@ -11,6 +11,8 @@ Memoir trailer for *If I Do Say So Myself…* by Florence K.
 | ElevenLabs flow | active | `ouI1BFv2ROZPnHtSSDwr` |
 | Cover reference | library asset | `RWjkzQsZ5gFGkCjYF9Wt` |
 | Previous Scene 1 still | **retired — do not animate** | gen `IuT4ljAAW51SzdLGADF7` |
+| Keyframes 2–6 | **LOCKED / APPROVED** | Use existing stills. Do not regenerate. |
+| Scene 1 keyframe & video | leave as-is | Young-adult reflective retake after Scenes 2–6 videos. |
 
 ## Take A narration (approved)
 
@@ -46,8 +48,36 @@ Memoir trailer for *If I Do Say So Myself…* by Florence K.
 | Duration | 8s (nearest Kling length to Beat 1's 8.202s) |
 | Resolution | 1080p, 16:9 |
 | Actual length | 8.042s, 1924×1076 |
+| Status | leave as-is; Scene 1 retake after Scenes 2–6 videos |
+
+## Scene 2 video
+
+| Item | Value |
+|------|--------|
+| File | `video/scene2_clip.mp4` |
+| Generation ID | `YKYZnXfQywgV8FzBdp5I` |
+| Node | `hLKgdqOiPlx33mab8b0O` |
+| Model | `kling-4` |
+| Start frame | Scene 2 keyframe `wNyluSMpwfBUU2mc6gsW` |
+| Duration | 10s (nearest Kling length to Beat 2's 10.031s) |
+| Resolution | 720p, 16:9 |
+| Actual length | 10.042s, 1280×716 |
+| Status | generated this pass; awaiting sign-off |
+
+## Scene 3 video
+
+| Item | Value |
+|------|--------|
+| File | `video/scene3_clip.mp4` |
+| Generation ID | `V00wqxRJHFOUZtyijk1I` |
+| Node | `PhP6SDDWvmkP4Od1himF` |
+| Model | `kling-4` |
+| Start frame | Scene 3 keyframe `Es70TZOjnpKgqauWZoBY` |
+| Duration | 8s (nearest Kling length to Beat 3's 7.967s) |
+| Resolution | 720p, 16:9 |
+| Actual length | 8.042s, 1280×716 |
 | Status | generated this pass; awaiting sign-off |
 
 ## Held for sign-off
 
-Do not generate yet: Scene 2–6 video clips, music score, SFX, or the rough-cut assembly.
+Do not generate yet: Scene 4–6 video clips, Scene 1 retake, music score, SFX, or the rough-cut assembly.
